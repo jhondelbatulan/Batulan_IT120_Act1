@@ -40,3 +40,7 @@ git add Background.txt
 git status
 git commit -m "Background.txt was updated successfully"
 git checkout Batulan_B4
+git status
+git add Readme.txt
+git status
+git commit -m "Readme.txt was updated successfully"
